@@ -1769,6 +1769,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "2ecc9a92cfec4840": {
+   "first_seen": "2026-12-01",
+   "verdict": "waiting"
+  },
   "2ecf64556b0374bf": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -7451,6 +7455,10 @@
   },
   "c5400a6bdd1ebe2f": {
    "first_seen": "2026-10-19",
+   "verdict": "waiting"
+  },
+  "c56d41a446adda76": {
+   "first_seen": "2026-12-01",
    "verdict": "waiting"
   },
   "c576953ded7f789f": {
