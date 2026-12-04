@@ -4241,6 +4241,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "70ca3e8bf3c60297": {
+   "first_seen": "2026-12-04",
+   "verdict": "quarantined"
+  },
   "70fd074e9ded9aea": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -8620,6 +8624,10 @@
   "e3e1a531857b5ce5": {
    "first_seen": "2026-10-19",
    "verdict": "waiting"
+  },
+  "e413558f8650b7ac": {
+   "first_seen": "2026-12-04",
+   "verdict": "quarantined"
   },
   "e4247b1b4f8a41c9": {
    "first_seen": "2026-09-27",
