@@ -229,19 +229,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "fcf0071560d32913c9d4f820e0d7ca467c881619",
         "head_checked": "2026-12-08",
-        "installs": 1678897,
+        "installs": 1684899,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-09-27",
         "files_scanned": 4
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -306,12 +306,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 78079,
-        "forks": 6165,
+        "stars": 78404,
+        "forks": 6194,
         "checked": "2026-12-08",
         "head_sha": "a32f24407364c74c812b43c15926d638bee1e072",
         "head_checked": "2026-12-08",
-        "installs": 15991,
+        "installs": 16142,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -346,19 +346,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 125459,
-        "forks": 7363,
+        "stars": 125635,
+        "forks": 7376,
         "checked": "2026-12-08",
         "head_sha": "7d76b13b00c620599a840dcc131ad43f0eeb2e6b",
         "head_checked": "2026-12-08",
-        "installs": 669786,
+        "installs": 671371,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-08",
         "files_scanned": 2
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -423,19 +423,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 65304,
-        "forks": 3846,
+        "stars": 65550,
+        "forks": 3862,
         "checked": "2026-12-08",
         "head_sha": "8b2ebe1769ebbba539ccfcd5176ea5b329926fe4",
         "head_checked": "2026-12-08",
-        "installs": 39266,
+        "installs": 39629,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-12-06",
         "files_scanned": 3
       },
-      "pushed": "2026-12-06",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -464,19 +464,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "4536c43243015826ff5a107fa6379f3f2419ae6c",
         "head_checked": "2026-12-08",
-        "installs": 1225117,
+        "installs": 1229003,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-12-05",
         "files_scanned": 2
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -505,19 +505,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "3e16bfae7f8810fc16e49adce5e7fe0773c79762",
         "head_checked": "2026-12-08",
-        "installs": 1031736,
+        "installs": 1035287,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-12-06",
         "files_scanned": 5
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -544,19 +544,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "d80fa0f4ebe0c5714af0adf8670336065233ecc6",
         "head_checked": "2026-12-08",
-        "installs": 604652,
+        "installs": 607897,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-05",
         "files_scanned": 2
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -583,19 +583,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
         "head_checked": "2026-12-08",
-        "installs": 888339,
+        "installs": 892084,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-29",
         "files_scanned": 2
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -624,19 +624,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "321658273cb1d20b76026717d027d505790106d4",
         "head_checked": "2026-12-08",
-        "installs": 654321,
+        "installs": 657607,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-05",
         "files_scanned": 2
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -666,12 +666,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 123344,
-        "forks": 12826,
+        "stars": 123566,
+        "forks": 12843,
         "checked": "2026-12-08",
         "head_sha": "24596abf8689b895737c5681a642682c66f58058",
         "head_checked": "2026-12-08",
-        "installs": 83547,
+        "installs": 83984,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -705,12 +705,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 65032,
-        "forks": 9652,
+        "stars": 65230,
+        "forks": 9694,
         "checked": "2026-12-08",
         "head_sha": "7944be5ee2fa008f17c0aa9e7ee948491238f206",
         "head_checked": "2026-12-08",
-        "installs": 281513,
+        "installs": 282681,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -744,12 +744,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 65032,
-        "forks": 9652,
+        "stars": 65230,
+        "forks": 9694,
         "checked": "2026-12-08",
         "head_sha": "6d123b4fae5f9160005f75a8870349e4df5a31aa",
         "head_checked": "2026-12-08",
-        "installs": 179582,
+        "installs": 180380,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -784,12 +784,12 @@
         "notes": "Claude Code folder shown. Anthropic's terms keep these files for use inside Anthropic's own products, so don't copy them into other tools. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
         "head_checked": "2026-12-08",
-        "installs": 273288,
+        "installs": 274218,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -824,12 +824,12 @@
         "notes": "Claude Code folder shown. Anthropic's terms keep these files for use inside Anthropic's own products, so don't copy them into other tools. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
         "head_checked": "2026-12-08",
-        "installs": 246583,
+        "installs": 247334,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -864,12 +864,12 @@
         "notes": "Claude Code folder shown. Anthropic's terms keep these files for use inside Anthropic's own products, so don't copy them into other tools. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
         "head_checked": "2026-12-08",
-        "installs": 234367,
+        "installs": 235184,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -904,12 +904,12 @@
         "notes": "Claude Code folder shown. Anthropic's terms keep these files for use inside Anthropic's own products, so don't copy them into other tools. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
         "head_checked": "2026-12-08",
-        "installs": 214065,
+        "installs": 214830,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -943,12 +943,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f",
         "head_checked": "2026-12-08",
-        "installs": 1222560,
+        "installs": 1227103,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -982,12 +982,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 126841,
-        "forks": 8612,
+        "stars": 127178,
+        "forks": 8635,
         "checked": "2026-12-08",
         "head_sha": "b900a8075fd7a2449bd6f414a2ae79657e95363c",
         "head_checked": "2026-12-08",
-        "installs": 876680,
+        "installs": 880550,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1021,19 +1021,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 63580,
-        "forks": 3822,
+        "stars": 63815,
+        "forks": 3833,
         "checked": "2026-12-08",
         "head_sha": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
         "head_checked": "2026-12-08",
-        "installs": 517844,
+        "installs": 520766,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-11-13",
         "files_scanned": 1
       },
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1062,12 +1062,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 126841,
-        "forks": 8612,
+        "stars": 127178,
+        "forks": 8635,
         "checked": "2026-12-08",
         "head_sha": "825e306497883c421c541b167e106b243e0ca2e7",
         "head_checked": "2026-12-08",
-        "installs": 458840,
+        "installs": 458842,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1101,19 +1101,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 63580,
-        "forks": 3822,
+        "stars": 63815,
+        "forks": 3833,
         "checked": "2026-12-08",
         "head_sha": "0f2e23b32bb1265e84cff8d3e75785fec953fb1b",
         "head_checked": "2026-12-08",
-        "installs": 339866,
+        "installs": 341974,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-11-13",
         "files_scanned": 1
       },
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1140,12 +1140,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "b9e19e6f44773509fbdd7001d77ff41a49a486c1",
         "head_checked": "2026-12-08",
-        "installs": 112379,
+        "installs": 112808,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1179,12 +1179,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 205565,
-        "forks": 24091,
+        "stars": 205913,
+        "forks": 24122,
         "checked": "2026-12-08",
         "head_sha": "b9e19e6f44773509fbdd7001d77ff41a49a486c1",
         "head_checked": "2026-12-08",
-        "installs": 148920,
+        "installs": 149716,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1220,12 +1220,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 334505,
-        "forks": 29940,
+        "stars": 335019,
+        "forks": 29916,
         "checked": "2026-12-08",
         "head_sha": "3be5aad3dd2400ef23b15680969f4bcd3b6d7b8b",
         "head_checked": "2026-12-08",
-        "installs": 306558,
+        "installs": 308186,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1264,19 +1264,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "3f599139104dfceabc7754eeb91319802f85e042",
         "head_checked": "2026-12-08",
-        "installs": 1331954,
+        "installs": 1336143,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-07",
         "files_scanned": 8
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1305,19 +1305,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "f3fc5632f401156837ee3872f14fe33ccf1024ea",
         "head_checked": "2026-12-08",
-        "installs": 1019759,
+        "installs": 1023759,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-07",
         "files_scanned": 3
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1346,12 +1346,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 239229,
-        "forks": 23763,
+        "stars": 239478,
+        "forks": 23798,
         "checked": "2026-12-08",
         "head_sha": "64723a49ea6117894304eb491f0d32a60570bf45",
         "head_checked": "2026-12-08",
-        "installs": 51555,
+        "installs": 51790,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1387,12 +1387,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 206687,
-        "forks": 11942,
+        "stars": 207272,
+        "forks": 11991,
         "checked": "2026-12-08",
         "head_sha": "df9e89941d50419fd5bcf1de41e28097f1db49b2",
         "head_checked": "2026-12-08",
-        "installs": 160884,
+        "installs": 162216,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1433,19 +1433,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "1429e4df7b36da88b03123bbe70dd62bb512bc18",
         "head_checked": "2026-12-08",
-        "installs": 1356696,
+        "installs": 1360789,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-12-04",
         "files_scanned": 13
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1552,19 +1552,19 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "328fd0e646d0e2dc2dc3ed9cbee6d88bf99be9c7",
         "head_checked": "2026-12-08",
-        "installs": 1166361,
+        "installs": 1170301,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-12-04",
         "files_scanned": 4
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1589,12 +1589,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 126841,
-        "forks": 8612,
+        "stars": 127178,
+        "forks": 8635,
         "checked": "2026-12-08",
         "head_sha": "f6831c5df8ad546c2567535442f1691a823868e3",
         "head_checked": "2026-12-08",
-        "installs": 401142,
+        "installs": 401143,
         "installs_source": "skills.sh"
       },
       "checked": {
@@ -1629,19 +1629,19 @@
         "notes": "Claude Code only: this sets up a Claude Code hook. Claude Code folder shown. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
         "head_sha": "321658273cb1d20b76026717d027d505790106d4",
         "head_checked": "2026-12-08",
-        "installs": 613334,
+        "installs": 615587,
         "installs_source": "skills.sh"
       },
       "checked": {
         "date": "2026-10-05",
         "files_scanned": 3
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT"
     },
     {
@@ -1674,15 +1674,15 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
-        "installs": 439709,
+        "installs": 442841,
         "installs_source": "skills.sh",
         "head_sha": "f72828b1963140a33111a18bb3c4c64ebac305bc",
         "head_checked": "2026-12-08"
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT",
       "checked": {
         "date": "2026-12-05",
@@ -1718,15 +1718,15 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
-        "installs": 439093,
+        "installs": 442481,
         "installs_source": "skills.sh",
         "head_sha": "b6bfc4e8dc8520259ea3f8a396e37a36bc85deb6",
         "head_checked": "2026-12-08"
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT",
       "checked": {
         "date": "2026-12-04",
@@ -1757,15 +1757,15 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
-        "installs": 325376,
+        "installs": 328574,
         "installs_source": "skills.sh",
         "head_sha": "e484a8095543718ced436b9b49a8160ed4554000",
         "head_checked": "2026-12-08"
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT",
       "checked": {
         "date": "2026-10-01",
@@ -1798,15 +1798,15 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 342136,
-        "forks": 29047,
+        "stars": 342861,
+        "forks": 29100,
         "checked": "2026-12-08",
-        "installs": 186249,
+        "installs": 188407,
         "installs_source": "skills.sh",
         "head_sha": "742afa6b936d17c8dcc790748840e4992edd42fa",
         "head_checked": "2026-12-08"
       },
-      "pushed": "2026-12-07",
+      "pushed": "2026-12-08",
       "license": "MIT",
       "checked": {
         "date": "2026-11-24",
@@ -1838,12 +1838,12 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 8415,
-        "forks": 821,
+        "stars": 8461,
+        "forks": 825,
         "checked": "2026-12-08",
-        "installs": 5877,
+        "installs": 5957,
         "installs_source": "skills.sh",
-        "head_sha": "b60c7e99e76c49b6745b110ab1d1b53bc9032c7c",
+        "head_sha": "a6fccc853406f7e5ba844010098817ec31164ffd",
         "head_checked": "2026-12-08"
       },
       "pushed": "2026-12-08",
@@ -1877,15 +1877,15 @@
         "notes": "Claude Code folder shown. Codex: ~/.agents/skills/ · Cursor: ~/.cursor/skills/ · Gemini CLI: ~/.gemini/skills/ · Copilot: ~/.copilot/skills/. Loads in a new session."
       },
       "signals": {
-        "stars": 63580,
-        "forks": 3822,
+        "stars": 63815,
+        "forks": 3833,
         "checked": "2026-12-08",
-        "installs": 66428,
+        "installs": 68930,
         "installs_source": "skills.sh",
         "head_sha": "3fea8f7b56ded89a8bd61c0b3942e6a2844e64ad",
         "head_checked": "2026-12-08"
       },
-      "pushed": "2026-12-02",
+      "pushed": "2026-12-08",
       "license": "MIT",
       "checked": {
         "date": "2026-11-29",

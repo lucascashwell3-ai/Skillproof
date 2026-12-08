@@ -1049,6 +1049,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "1997fa0d1e8a0042": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
+  },
   "19afca37e0fb8665": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -1165,6 +1169,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "1e21012d41cd1542": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
+  },
   "1e2b285a1e63de02": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -1260,6 +1268,10 @@
   "20b35a26a3eaad8b": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
+  },
+  "20b416cbca23a800": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
   },
   "20c130dd66aae054": {
    "first_seen": "2026-10-29",
@@ -1651,6 +1663,10 @@
   },
   "29f46a40f0b6b6be": {
    "first_seen": "2026-10-21",
+   "verdict": "waiting"
+  },
+  "2ab3d7aaaf01f814": {
+   "first_seen": "2026-12-08",
    "verdict": "waiting"
   },
   "2ac6ca479dfd1173": {
@@ -2157,6 +2173,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "3913ce06f584f496": {
+   "first_seen": "2026-12-08",
+   "verdict": "tied to one vendor's product or a paid service"
+  },
   "394ac35b22630d62": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -2544,6 +2564,10 @@
   "44c4cafd9c4c9b45": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
+  },
+  "44cbfcdc5360a37c": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
   },
   "44d85850ea67886b": {
    "first_seen": "2026-09-27",
@@ -4069,6 +4093,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "6c78742bd0474512": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
+  },
   "6c80740b2b3b2cfd": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -5121,6 +5149,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "88fe0b43bf38bac9": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
+  },
   "89201512a97c3d4c": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -5228,6 +5260,10 @@
   "8b649ecd1895edb7": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
+  },
+  "8b84e7edd5bea107": {
+   "first_seen": "2026-12-08",
+   "verdict": "tied to one vendor's product or a paid service"
   },
   "8b9718ae2659d7ff": {
    "first_seen": "2026-09-27",
@@ -7745,6 +7781,10 @@
    "first_seen": "2026-10-29",
    "verdict": "tied to one vendor's product or a paid service"
   },
+  "cc82c0e48882fba7": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
+  },
   "cc98915278a9efde": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -8681,6 +8721,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "e4dee700c2b6c3a5": {
+   "first_seen": "2026-12-08",
+   "verdict": "quarantined"
+  },
   "e4e7723ab6ff718d": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -8992,6 +9036,10 @@
   "ec592b0ff22c6d35": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
+  },
+  "ec79ec4a1508dcf5": {
+   "first_seen": "2026-12-08",
+   "verdict": "waiting"
   },
   "ecd0443eb8c09476": {
    "first_seen": "2026-09-27",
