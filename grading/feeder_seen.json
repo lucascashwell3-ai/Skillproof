@@ -3049,6 +3049,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "518930d7bbb3039a": {
+   "first_seen": "2026-12-13",
+   "verdict": "a skill with this name is already listed (no twins)"
+  },
   "519b187db0a9589d": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -4464,6 +4468,10 @@
   "74e9f550ca4fc07e": {
    "first_seen": "2026-12-03",
    "verdict": "waiting"
+  },
+  "74ead8ae0cfebe5c": {
+   "first_seen": "2026-12-13",
+   "verdict": "a skill with this name is already listed (no twins)"
   },
   "757712d971654e1a": {
    "first_seen": "2026-09-27",
