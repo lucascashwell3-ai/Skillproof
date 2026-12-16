@@ -1541,6 +1541,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "265bc77e0fdd9faf": {
+   "first_seen": "2026-12-16",
+   "verdict": "waiting"
+  },
   "2678c6909af2e23b": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -7001,6 +7005,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "b9e4625ebbf546ca": {
+   "first_seen": "2026-12-16",
+   "verdict": "tied to one vendor's product or a paid service"
+  },
   "b9f0abe7eeb077b6": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -9643,6 +9651,10 @@
   },
   "fc208590624e931c": {
    "first_seen": "2026-10-01",
+   "verdict": "waiting"
+  },
+  "fc3a286e43accaa3": {
+   "first_seen": "2026-12-16",
    "verdict": "waiting"
   },
   "fc3c3f120017ac94": {
