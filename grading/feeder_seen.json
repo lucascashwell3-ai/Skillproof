@@ -2085,6 +2085,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "3609f81064d57a5f": {
+   "first_seen": "2026-12-17",
+   "verdict": "waiting"
+  },
   "36245b0de606d0c6": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -5133,6 +5137,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "875d8cafef857552": {
+   "first_seen": "2026-12-17",
+   "verdict": "source repo under 1,000 stars (not an original)"
+  },
   "876781d63a5482c8": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -5168,6 +5176,10 @@
   "889eb360e607cf11": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
+  },
+  "88f19c8bc074ae4f": {
+   "first_seen": "2026-12-17",
+   "verdict": "waiting"
   },
   "88fad5262f5e36ce": {
    "first_seen": "2026-09-27",
