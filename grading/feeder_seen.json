@@ -2825,6 +2825,10 @@
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
   },
+  "4a56963a6e6f0ef3": {
+   "first_seen": "2026-12-20",
+   "verdict": "tied to one vendor's product or a paid service"
+  },
   "4a67a95636190120": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
@@ -4296,6 +4300,10 @@
   "6f4b1d4c1297df53": {
    "first_seen": "2026-09-27",
    "verdict": "already there when the list was chosen by hand"
+  },
+  "6f504f17dd59f9f7": {
+   "first_seen": "2026-12-20",
+   "verdict": "tied to one vendor's product or a paid service"
   },
   "6f51c2b82a0e8e42": {
    "first_seen": "2026-11-04",
